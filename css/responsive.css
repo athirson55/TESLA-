@@ -1,0 +1,96 @@
+/* 2xl */
+@media (max-width: 1536px) {
+}
+
+/* xl */
+@media (max-width: 1280px) {
+}
+
+/* lg */
+@media (max-width: 1024px) {
+  .container {
+    width: 90%;
+  }
+
+  .main_nave {
+    display: none;
+  }
+
+  .mobile-nav {
+    display: flex;
+  }
+
+  .text-hero {
+    width: 100%;
+    padding-top: 300px;
+  }
+
+  .grid-cars {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bottom-text {
+    padding: 60px 20px;
+  }
+  .bottom-text .text-block {
+    width: 100%;
+  }
+
+  .menu-footer ul {
+    gap: 20px;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .baner-car .photo-car img {
+    width: 100%;
+  }
+}
+
+/* md */
+@media (max-width: 768px) {
+}
+
+/* sm */
+@media (max-width: 640px) {
+  .brand img {
+    width: 240px;
+  }
+
+  .text-hero h1 {
+    font-size: 24px;
+    margin-top: 100px;
+  }
+
+  .hero-butons {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .btns-banner {
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .grid-feature {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-feature h3 {
+    letter-spacing: 2px;
+  }
+
+  .contact-form .form {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .form-button {
+    flex-direction: column;
+  }
+}
+/* xs */
+@media (max-width: 475px) {
+  .text-hero {
+    padding-top: 20px;
+  }
+}

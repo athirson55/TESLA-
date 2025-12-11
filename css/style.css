@@ -1,0 +1,478 @@
+/* Define a fonte padrão para todo o documento */
+body {
+  font-family: "Orbitron", sans-serif;
+  box-sizing: border-box; /* Inclui padding e border na largura e altura totais */
+}
+
+/* Estiliza os cabeçalhos h3 */
+h3 {
+  font-size: 14px; /* Tamanho da fonte */
+  color: #9a9999; /* Cor do texto cinza claro */
+  letter-spacing: 10px; /* Espaçamento entre letras */
+}
+
+/* Estiliza o cabeçalho principal da página */
+.main_header {
+  background-color: #212121; /* Cor de fundo escura */
+  color: #9a9999; /* Cor do texto cinza claro */
+  padding: 25px 0; /* Espaçamento interno superior e inferior */
+}
+
+.main-light {
+  background-color: #f1f1f1; /* Cor de fundo clara */
+}
+
+/* Estiliza os links da navegação principal */
+.main_nave ul li a {
+  color: #9a9999; /* Cor dos links */
+  text-decoration: none; /* Remove sublinhado dos links */
+}
+
+/* Container principal com largura fixa e centralizado */
+.container {
+  width: 1180px; /* Largura fixa */
+  margin: 0 auto; /* Centraliza horizontalmente */
+}
+
+/* Container flexível para layout em linha */
+.container-flex {
+  display: flex; /* Ativa o flexbox */
+}
+
+/* Estiliza a lista de navegação como flexbox */
+.main_nave nav ul {
+  display: flex; /* Organiza itens em linha */
+  gap: 30px; /* Espaçamento entre os itens */
+  font-size: 12px; /* Tamanho da fonte */
+}
+
+/* Layout do container flexível no cabeçalho */
+.main_header .container-flex {
+  justify-content: space-between; /* Distribui elementos nas extremidades */
+  align-items: center; /* Alinha verticalmente ao centro */
+}
+
+/* Efeito hover nos links da navegação */
+.main_nave ul li a:hover {
+  color: #fff; /* Muda cor para branco ao passar o mouse */
+  transition: all 0.3s; /* Transição suave*/
+}
+
+.main-light .main_nave ul li a:hover {
+  color: #212121; /* Muda cor para preto ao passar o mouse */
+  transition: all 0.3s; /* Transição suave */
+}
+
+/* Seção hero com imagem de fundo */
+.hero {
+  background-image: url(../assets/banner-1.avif); /* Imagem de fundo */
+  background-size: cover; /* Cobre toda a área */
+  background-position: center; /* Centraliza a imagem */
+  padding: 54px 0; /* Espaçamento interno vertical */
+}
+
+/* Título principal da seção hero */
+.hero h1 {
+  font-size: 36px; /* Tamanho grande para o título */
+  color: #fff; /* Cor branca */
+  font-weight: normal; /* Peso normal da fonte */
+  line-height: 1.2; /* Altura da linha compacta */
+}
+
+/* Parágrafo da seção hero */
+.hero p {
+  font-size: 16px; /* Tamanho padrão */
+  color: #fff; /* Cor branca */
+  line-height: 2; /* Altura da linha dupla para legibilidade */
+  margin: 20px 0; /* Margem vertical */
+  font-weight: 300; /* Peso da fonte mais leve */
+}
+
+/* Layout flexível específico da seção hero */
+.hero .container-flex {
+  flex-direction: column; /* Organiza elementos em coluna */
+  justify-content: flex-start; /* Alinha ao topo */
+  height: 70vh; /* Altura de 70% da viewport */
+}
+
+/* Centraliza o conteúdo da marca/logo */
+.brand {
+  text-align: center; /* Centraliza texto e elementos inline */
+}
+
+/* Estiliza a imagem da marca/logo */
+.brand img {
+  width: 380px; /* Largura fixa da imagem */
+  margin: 0 auto; /* Centraliza horizontalmente */
+  margin-top: -40px; /* Move a logo para cima - ajuste o valor conforme necessário */
+}
+
+/* Container dos botões na seção hero */
+.hero-butons {
+  display: flex; /* Layout flexível */
+  gap: 20px; /* Espaçamento entre botões */
+}
+
+/* Estilo do botão principal */
+.btn,
+.btn-primary {
+  background-color: #212121; /* Fundo escuro */
+  color: #9a9999; /* Texto cinza claro */
+  border: none; /* Remove borda padrão */
+  font-family: "Orbitron", sans-serif; /* Fonte personalizada */
+  font-weight: 700; /* Texto em negrito */
+  text-transform: uppercase; /* Texto em maiúsculas */
+  border-radius: 3px; /* Bordas ligeiramente arredondadas */
+  padding: 15px 80px; /* Espaçamento interno generoso */
+  font-size: 10px; /* Tamanho da fonte */
+  letter-spacing: 2px; /* Espaçamento entre letras */
+}
+
+/* Efeito hover do botão principal */
+.btn-primary:hover {
+  border-bottom: #9a9999 4px solid; /* Adiciona borda inferior ao passar o mouse */
+  transition: all 0.3s; /* Transição suave (deveria ser 'transition') */
+}
+
+/* Container do texto na seção hero */
+.text-hero {
+  /* Ocupa metade da largura disponível */
+  margin-top: 120px; /* Move todo o conteúdo de texto para baixo - ajuste conforme necessário */
+  width: 50%; /* Largura de 50% do contêiner pai */
+}
+
+/* Grade de carros na seção principal */
+.grid-cars {
+  display: grid; /* Usa layout de grade */
+  grid-template-columns: repeat(4, 1fr); /* Três colunas de largura igual */
+  text-align: center; /* Centraliza o texto dentro dos artigos */
+  gap: 50px; /* Espaçamento entre os itens da grade */
+  margin-top: 40px; /* Margem superior */
+}
+
+/* Estiliza as imagens dentro dos artigos da grade de carros */
+.grid-cars article img {
+  width: 100%; /* Imagem ocupa toda a largura do artigo */
+}
+
+/* Estiliza o modelo do carro */
+h2.car-model {
+  font-size: 14px; /* Tamanho da fonte */
+  color: #212121; /* Cor do texto escura */
+  text-transform: uppercase; /* Texto em maiúsculas */
+  letter-spacing: 10px; /* Espaçamento entre letras */
+  font-weight: 700; /* Texto em negrito */
+  margin: 20px 0; /* Margem inferior */
+}
+
+/* Container dos links na seção de carros */
+.link {
+  display: flex; /* Layout flexível */
+  gap: 20px; /* Espaçamento entre os links */
+  justify-content: center; /* Centraliza os links */
+}
+
+/* Estiliza os links dos carros */
+.link a {
+  color: #9a9999; /* Cor cinza claro */
+  font-size: 10px; /* Tamanho da fonte */
+  text-transform: uppercase; /* Texto em maiúsculas */
+  letter-spacing: 4px; /* Espaçamento entre letras */
+  text-decoration: none; /* Remove sublinhado */
+}
+
+/* Efeito hover nos links dos carros */
+.link a:hover {
+  color: #212121; /* Muda cor para branco ao passar o mouse */
+  transition: all 0.3s; /* Transição suave (deveria ser 'transition') */
+}
+
+/* Espaçamento vertical da grade principal */
+.main-grid {
+  padding: 50px 0; /* Espaçamento vertical */
+}
+
+/* Estiliza a seção de banner completo */
+.full-banner {
+  background-size: cover; /* Cobre toda a área */
+  background-position: center; /* Centraliza a imagem */
+  height: 75vh; /* Altura de 70% da viewport */
+  display: flex; /* Layout flexível */
+  flex-direction: column; /* Organiza elementos em coluna */
+  align-items: center; /* Centraliza horizontalmente */
+  padding: 60px 0; /* Espaçamento interno vertical */
+  justify-content: flex-start; /* Alinha o conteúdo ao final (parte inferior) */
+}
+
+/* Estiliza o título do banner completo */
+.full-banner h4 {
+  color: #fff; /* Cor branca */
+  font-size: 36px; /* Tamanho grande para o título */
+  text-transform: uppercase; /* Texto em maiúsculas */
+  letter-spacing: 15px; /* Espaçamento entre letras */
+}
+
+/* Container dos botões no banner completo */
+.btns-banner {
+  display: flex; /* Layout flexível */
+  gap: 20px; /* Espaçamento entre botões */
+  justify-content: flex-end; /* Alinha os botões à direita */
+  margin-top: auto; /* Empurra os botões para a parte inferior do banner */
+}
+
+.btns-banner a {
+  text-decoration: none; /* Remove sublinhado */
+}
+
+/* Estilo dos botões no banner completo */
+.btn {
+  border: none; /* Remove borda padrão */
+  font-family: "Orbitron", sans-serif; /* Fonte personalizada */
+  font-weight: 700; /* Texto em negrito */
+  text-transform: uppercase; /* Texto em maiúsculas */
+  padding: 15px 80px; /* Espaçamento interno generoso */
+  border-radius: 3px; /* Bordas ligeiramente arredondadas */
+  font-size: 10px; /* Tamanho da fonte */
+  letter-spacing: 2px; /* Espaçamento entre letras */
+  cursor: pointer; /* Cursor de ponteiro ao passar o mouse */
+  transition: all 0.3s; /* Transição suave */
+}
+
+/* Estilo do botão azul */
+.btn-blue {
+  background-color: #2760f2; /* Fundo azul */
+  color: #fff; /* Texto branco */
+}
+
+/* Estilo do botão branco */
+.btn-wite {
+  background-color: #fff; /* Fundo branco */
+  color: #535353; /* Texto escuro */
+}
+
+/* Efeito hover nos botões */
+.btn:hover {
+  background-color: red; /* Muda fundo para vermelho ao passar o mouse */
+}
+
+/* Seção de texto inferior */
+.bottom-text {
+  background-color: #fff; /* Fundo branco */
+  padding: 20px 0; /* Espaçamento interno vertical */
+  text-align: center; /* Centraliza o texto */
+}
+
+/* Estiliza o parágrafo dentro da seção de texto inferior */
+.bottom-text p {
+  font-family: sans-serif; /* Fonte sans-serif */
+  font-size: 12px; /* Tamanho da fonte */
+  color: #282828; /* Cor do texto escuro */
+  line-height: 2; /* Altura da linha dupla para legibilidade */
+  margin-bottom: 20px; /* Margem inferior */
+}
+
+/* Container do bloco de texto */
+.text-block {
+  width: 40%; /* Largura de 40% do contêiner pai */
+  margin: 0 auto; /* Centraliza horizontalmente */
+  margin-top: 40px; /* Espaçamento superior */
+}
+
+/* Estiliza o rodapé do menu */
+.menu-footer {
+  text-align: center; /* Centraliza o texto */
+  padding: 40px 0; /* Espaçamento interno vertical */
+}
+
+/* Estiliza a lista de links no rodapé */
+.menu-footer ul {
+  display: flex; /* Layout flexível */
+  justify-content: center; /* Centraliza os itens */
+  gap: 50px; /* Controla o espaçamento entre os itens - ajuste conforme necessário */
+}
+
+/* Estiliza os links no rodapé */
+.menu-footer ul li a {
+  text-decoration: none; /* Remove sublinhado */
+  font-size: 10px; /* Tamanho da fonte */
+  color: #212121; /* Cor do texto escuro */
+  text-transform: uppercase; /* Texto em maiúsculas */
+  letter-spacing: 2px; /* Espaçamento entre letras */
+}
+
+/* Efeito hover nos links do rodapé */
+.menu-footer ul li a:hover {
+  color: #2760f2; /* Muda cor para azul ao passar o mouse */
+  transition: all 0.3s; /* Transição suave (deveria ser 'transition') */
+}
+
+/* Estiliza o rodapé da marca/logo */
+.brand-footer {
+  text-align: center; /* Centraliza o conteúdo */
+  padding: 40px 0; /* Espaçamento interno vertical */
+}
+
+.baner-car {
+  padding: 60px 0; /* Espaçamento interno vertical */
+}
+
+/* Estiliza os títulos na seção de banner de carro */
+.baner-car h2 {
+  color: #9a9999; /* Cor cinza claro */
+  text-transform: uppercase; /* Texto em maiúsculas */
+  letter-spacing: 10px; /* Espaçamento entre letras */
+  font-size: 10px; /* Tamanho da fonte */
+}
+
+/* Estiliza o título principal na seção de banner de carro */
+.baner-car h1 {
+  color: #212121; /* Cor do texto escura */
+  font-size: 14px; /* Tamanho da fonte */
+  text-transform: uppercase; /* Texto em maiúsculas */
+  letter-spacing: 10px; /* Espaçamento entre letras */
+  text-align: center; /* Centraliza o texto */
+  font-weight: 600; /* Peso da fonte semi-negrito */
+}
+
+/* Centraliza a imagem do carro */
+.photo-car {
+  text-align: center; /* Centraliza o conteúdo */
+}
+
+/* Estiliza a imagem do carro */
+.grid-feature {
+  display: grid; /* Usa layout de grade */
+  grid-template-columns: repeat(3, 1fr); /* Três colunas de largura igual */
+  gap: 15px; /* Espaçamento entre os itens da grade */
+}
+
+/* Estiliza cada item da seção de recursos */
+.item-feature {
+  display: flex; /* Layout flexível */
+  flex-direction: column; /* Organiza elementos em coluna */
+  gap: 20px; /* Espaçamento entre os elementos */
+}
+
+/* Estiliza a imagem dentro de cada item de recurso */
+.item-feature img {
+  max-width: 100%; /* Imagem ocupa toda a largura do contêiner pai */
+  border-radius: 5px; /* Bordas arredondadas */
+}
+
+/* Estiliza o título dentro de cada item de recurso */
+.item-feature h3 {
+  color: #000000; /* Cor do texto preta */
+  text-transform: uppercase; /* Texto em maiúsculas */
+  font-size: 14px; /* Tamanho da fonte */
+  font-weight: 700; /* Texto em negrito */
+}
+
+/*  Estiliza o texto dentro de cada item de recurso */
+.item-feature {
+  color: #828282; /* Cor do texto cinza */
+  font-size: 12px; /* Tamanho da fonte */
+  line-height: 2; /* Altura da linha dupla para legibilidade */
+  letter-spacing: 1px; /* Espaçamento entre letras */
+}
+
+/*  Estiliza a seção de banner */
+.banner {
+  padding: 60px 0; /* Espaçamento interno vertical */
+}
+
+/* Estiliza a imagem dentro da seção de banner */
+.banner img {
+  max-width: 100%; /* Imagem ocupa toda a largura do contêiner pai */
+  border-radius: 8px; /* Bordas arredondadas */
+}
+
+/* Estiliza o formulário de contato */
+.contact-form {
+  background-color: #2e2e2e; /* Fundo escuro */
+  padding: 60px 0; /* Espaçamento vertical */
+}
+
+/* Estiliza o título do formulário - CORRIGIDO */
+.contact-form h4 {
+  color: #81a3fe; /* Cor azul clara */
+  font-size: 10px; /* Tamanho da fonte */
+  text-transform: uppercase; /* Texto em maiúsculas */
+  letter-spacing: 10px; /* Espaçamento entre letras */
+  margin-bottom: 40px; /* Margem inferior */
+}
+
+/* Estiliza a linha horizontal */
+.contact-form hr {
+  margin: 40px 0; /* Margem vertical */
+  opacity: 0.2; /* Transparência */
+}
+
+/* Estiliza o container do formulário */
+.form {
+  display: grid; /* Layout em grade */
+  grid-template-columns: repeat(2, 1fr); /* Duas colunas iguais */
+  gap: 20px; /* Espaçamento entre itens */
+}
+
+/* Estiliza cada item do formulário */
+.item-form {
+  display: flex; /* Layout flexível */
+  flex-direction: column; /* Organiza em coluna */
+  gap: 10px; /* Espaçamento entre elementos */
+  margin-bottom: 10px; /* Margem inferior */
+}
+
+/* Estiliza os labels do formulário */
+.item-form label {
+  color: #c5c5c5; /* Cor cinza claro */
+  font-size: 10px; /* Tamanho da fonte */
+  text-transform: uppercase; /* Texto em maiúsculas */
+  letter-spacing: 5px; /* Espaçamento entre letras */
+}
+
+/* Estiliza os inputs do formulário */
+.item-form input {
+  height: 48px; /* Altura dos campos */
+  border-radius: 3px; /* Bordas arredondadas */
+  border: none; /* Remove borda */
+  font-size: 16px; /* Tamanho da fonte */
+  font-family: "Orbitron", sans-serif; /* Fonte personalizada */
+  padding-left: 15px; /* Espaçamento interno esquerdo */
+  padding-right: 15px; /* Espaçamento interno direito */
+}
+
+.btn-gray {
+  background-color: #828282; /* Fundo cinza */
+  color: #fff; /* Texto branco */
+}
+/* Estiliza o botão preto */
+.btn-black {
+  background-color: #000; /* Fundo preto */
+  color: #fff; /* Texto branco */
+}
+/* Container dos botões do formulário */
+.form-button {
+  display: flex; /* Layout flexível */
+  justify-content: flex-end; /* Alinha à direita */
+  gap: 20px; /* Espaçamento entre botões */
+}
+
+/*  Estilos responsivos */
+.mobile-nav div {
+  width: 32px; /* Largura da linha do menu hamburger */
+  height: 1px; /* Altura da linha do menu hamburger */
+  background-color: #ffffff; /* Cor branca */
+}
+
+/* Estilos do menu hamburger em tema claro */
+.main-light .mobile-nav div {
+  background-color: #000; /* Cor preta */
+}
+
+/*  Estilos responsivos */
+.mobile-nav {
+  display: flex; /* Layout flexível */
+  flex-direction: column; /* Organiza em coluna */
+  gap: 8px; /* Espaçamento entre as linhas */
+  display: none; /* Oculta o menu hamburger por padrão */
+}
